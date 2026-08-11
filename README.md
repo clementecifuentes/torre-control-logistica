@@ -8,20 +8,20 @@ del lead time por etapa, performance regional y calibración de la promesa de en
 
 ---
 
-## Hallazgos principales
+## Resultados
 
-- El nivel de servicio promedio fue **91,8% de entregas a tiempo**, pero con
-  caídas fuertes: en marzo de 2018 tocó un piso de **79%** — coincidiendo con el
-  pico de demanda post-navideño y saturación del correo.
-- La descomposición del lead time muestra que **el tránsito del correo explica
-  ~70% del tiempo total** (8-13 días según el mes); la preparación del vendedor
-  aporta ~3 días y la aprobación del pago menos de medio día. Cualquier mejora
-  de servicio pasa por el carrier, no por el vendedor.
-- **Fuerte brecha regional**: São Paulo recibe en 8,8 días promedio mientras
-  Bahía espera 19,4 — más del doble. El interior nordeste es la zona crítica.
-- La **promesa de entrega está sobredimensionada**: se prometen ~24 días cuando
-  se entrega en ~12. Hay espacio para promesas más agresivas (y competitivas)
-  sin sacrificar el % de cumplimiento — un trade-off clásico de e-commerce.
+- El nivel de servicio promedio fue de 91,8% de entregas a tiempo, pero con
+  caídas fuertes: en marzo de 2018 se tocó un piso de 79%, justo después del
+  pico de demanda navideño, con el correo saturado.
+- El tránsito del correo se lleva ~70% del tiempo total de entrega (entre 8 y
+  13 días según el mes). La preparación del vendedor aporta unos 3 días y la
+  aprobación del pago menos de medio día. Conclusión práctica: cualquier mejora
+  de servicio pasa por el carrier, no por apurar a los vendedores.
+- La brecha regional es enorme. São Paulo recibe en 8,8 días promedio y Bahía
+  espera 19,4, más del doble. El nordeste es la zona crítica.
+- Las promesas de entrega están infladas: se prometen ~24 días y se entrega
+  en ~12. Hay margen para comunicar fechas más agresivas sin romper el
+  cumplimiento, que es una palanca comercial interesante.
 
 ## Visualizaciones
 
