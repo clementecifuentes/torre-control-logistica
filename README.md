@@ -50,18 +50,18 @@ despacho al correo, entrega al cliente y fecha prometida.
 pip install -r requirements.txt
 
 # 1. Descargar los datos (~42 MB)
-python src/descargar_datos.py
+python src/download_data.py
 
 # 2. Generar las figuras
-python src/analisis.py
+python src/analysis.py
 ```
 
 ## Estructura
 
 ```
 ├── src/
-│   ├── descargar_datos.py   # descarga de los 4 datasets necesarios
-│   └── analisis.py          # KPIs logísticos y visualizaciones
+│   ├── download_data.py     # descarga de los 4 datasets necesarios
+│   └── analysis.py          # KPIs logísticos y visualizaciones
 ├── figures/                 # gráficos generados (PNG)
 ├── data/                    # datos crudos (no versionados)
 └── requirements.txt
