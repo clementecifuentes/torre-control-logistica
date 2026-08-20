@@ -9,6 +9,8 @@ Usage:
     python src/analysis.py
 """
 
+from pathlib import Path
+
 import matplotlib.pyplot as plt
 import pandas as pd
 
@@ -213,6 +215,7 @@ def plot_promise_vs_actual(df: pd.DataFrame) -> None:
 
 
 def main() -> None:
+    Path("figures").mkdir(exist_ok=True)
     df = load_data()
     print(f"Orders analysed: {len(df):,} | "
           f"window: {df['month'].min()} to {df['month'].max()} | "
